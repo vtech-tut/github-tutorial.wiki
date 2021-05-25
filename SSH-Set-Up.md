@@ -8,3 +8,6 @@ Enter the following in the terminal keeping the quotes but replacing the email w
 `ssh-keygen -t ed25519 -C "your_email@example.com"`
 You will now see a line that say something similar to this (on some machine it will look slightly different): `> Enter a file in which to save the key (/home/you/.ssh/id_ed25519): [Press enter]`
 Press enter, this will save the newly generated key in a global location on your machine, less headache later.
+
+# Setting a global username
+Use this command: `git config --global user.name "Mona Lisa"`
