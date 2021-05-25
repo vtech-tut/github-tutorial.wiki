@@ -3,7 +3,7 @@
 ### Heading 3
 
 Image
-[[https://github.com/vtech-tut/github-tutorial/main/Tahiti-Tehaupoo.jpg|alt=octocat]]
+[[https://github.com/vtech-tut/github-tutorial/main/Tahiti-Tehaupoo.jpg]]
 
 Link: [This repo](https://github.com/vtech-tut/github-tutorial)
 
